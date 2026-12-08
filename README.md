@@ -16,7 +16,8 @@ Escolha o JAR da versão exata do Minecraft e do loader que você usa. Cada vari
 | Loader | Minecraft | Java | Versão do mod | Guia e código |
 | --- | --- | --- | --- | --- |
 | Forge | 1.20.1 | 17 | 1.0.1 | [Abrir `forge/1.20.1`](forge/1.20.1/README.md) |
-| NeoForge | 1.21.1 | 21 | 1.0.1 | [Abrir `neoforge/1.21.1`](neoforge/1.21.1/README.md) |
+| NeoForge | 1.21.1 | 21 | 1.0.2 | [Abrir `neoforge/1.21.1`](neoforge/1.21.1/README.md) |
+| NeoForge | 1.21.11 | 21 | 1.0.1 | [Abrir `neoforge/1.21.11`](neoforge/1.21.11) |
 
 ## Compilar
 
